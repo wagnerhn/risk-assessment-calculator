@@ -1,8 +1,8 @@
 # Risk Assessment Calculator
 
-This project provides a simple command-line tool to calculate risk score based on impact and likelihood.
+Simple Python tool to calculate risk score based on impact and likelihood.
 
-## Risk Formula
+## Formula
 
 Risk Score = Impact × Likelihood
 
@@ -10,10 +10,10 @@ Risk Score = Impact × Likelihood
 
 | Score | Level |
 |------|------|
-|1-4|Low|
-|5-9|Medium|
-|10-16|High|
-|17-25|Critical|
+|1–4|Low|
+|5–9|Medium|
+|10–16|High|
+|17–25|Critical|
 
 ## Run
 
