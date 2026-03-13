@@ -1,8 +1,23 @@
 print("Risk Assessment Calculator")
 print("--------------------------")
 
-impact = int(input("Enter impact (1-5): "))
-likelihood = int(input("Enter likelihood (1-5): "))
+print("\nImpact scale:")
+print("1 - Minimal")
+print("2 - Low")
+print("3 - Moderate")
+print("4 - High")
+print("5 - Critical")
+
+impact = int(input("\nEnter impact (1-5): "))
+
+print("\nLikelihood scale:")
+print("1 - Rare")
+print("2 - Unlikely")
+print("3 - Possible")
+print("4 - Likely")
+print("5 - Almost certain")
+
+likelihood = int(input("\nEnter likelihood (1-5): "))
 
 risk_score = impact * likelihood
 
